@@ -162,7 +162,7 @@ export async function createAndPushCommit(
     })
   );
 
-  await $`gh api repos/${forkRepo}/contents/${LIBRARIES_FILE} -X PUT -H "Content-Type: application/json" --input commit.json"`.quiet();
+  await $`gh api repos/${forkRepo}/contents/${LIBRARIES_FILE} -X PUT -H "Content-Type: application/json" --input commit.json`.quiet();
 
   await tempLibrariesFile.delete();
 

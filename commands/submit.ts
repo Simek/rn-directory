@@ -284,7 +284,7 @@ export default async function submit() {
   commitProgress.start('Creating commit and pushing');
 
   const librariesArray = await fetchLibrariesFromForkBranch(forkRepo, branchName);
-  const libraryIndex = librariesArray.findIndex(({ githubUrl }) => githubUrl === githubUrl);
+  const libraryIndex = librariesArray.findIndex(({ githubUrl }) => githubUrl === repositoryUrl);
 
   if (libraryIndex !== -1) {
     log.warn(`Replacing already existing entry in the definitions file on the branch`);
